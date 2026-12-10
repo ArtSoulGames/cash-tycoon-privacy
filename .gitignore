@@ -1,0 +1,5 @@
+# This repo only hosts the privacy policy page.
+# Ignore everything except the page itself.
+*
+!.gitignore
+!index.html
